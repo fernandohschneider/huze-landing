@@ -2,28 +2,178 @@
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>HUZE</title>
-  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>HUZE — Sua obra, online</title>
+  <meta name="description" content="Da Ideação à Gestão: capture, acompanhe e gerencie sua obra com tecnologia, automação e inteligência HUZE.">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/main.css" />
+  <!-- AOS (scroll reveal) -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
 </head>
 <body>
-  <header>
-    <h1>HUZE</h1>
-    <nav>
-      <a href="#">Home</a>
-      <a href="#">Funcionalidades</a>
-      <a href="#">Contato</a>
-      <button id="login-btn">Login</button>
-    </nav>
+
+  <!-- NAVBAR -->
+  <header class="nav">
+    <div class="container nav-inner">
+      <div class="brand">
+        <div class="logo"></div>
+        <span>HUZE</span>
+      </div>
+      <nav class="nav-links">
+        <a href="#inicio">Início</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#contato">Contato</a>
+        <a class="btn btn-primary" href="/login">Login</a>
+      </nav>
+      <button class="nav-burger" aria-label="Abrir menu" onclick="document.body.classList.toggle('menu-open')">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
   </header>
-  <main>
-    <section>
-      <h2>Gerencie sua obra com inteligência</h2>
-      <p>Planeje, acompanhe e otimize cada etapa do seu projeto com a HUZE.</p>
-    </section>
-  </main>
-  <footer>
-    <p>© 2025 HUZE - Todos os direitos reservados</p>
+
+  <!-- HERO -->
+  <section id="inicio" class="hero">
+    <div class="glow"></div>
+    <div class="container hero-inner" data-aos="fade-up">
+      <h1>Sua obra, online.</h1>
+      <p>Da Ideação à Gestão, diversas soluções para sua obra. Capture, acompanhe e gerencie cada etapa com tecnologia, automação e inteligência HUZE.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-primary" href="/login">Login</a>
+        <a class="btn btn-outline" href="#pricing">Conheça mais</a>
+      </div>
+      <!-- Placeholder hero image -->
+      <div class="hero-media" data-aos="zoom-in" data-aos-delay="150">
+        <img src="assets/hero-placeholder-1920x1080.webp" alt="Preview do painel HUZE" />
+      </div>
+    </div>
+  </section>
+
+  <!-- COMO FUNCIONA -->
+  <section class="section alt" data-aos="fade-up">
+    <div class="container">
+      <h2>Como funciona</h2>
+      <div class="grid-3">
+        <div class="card">
+          <div class="icon"></div>
+          <h3>Capturar</h3>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer at ultrices neque.</p>
+        </div>
+        <div class="card">
+          <div class="icon"></div>
+          <h3>Sincronizar</h3>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer at ultrices neque.</p>
+        </div>
+        <div class="card">
+          <div class="icon"></div>
+          <h3>Acompanhar</h3>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer at ultrices neque.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RECURSOS -->
+  <section class="section" data-aos="fade-up">
+    <div class="container">
+      <h2>Recursos</h2>
+      <div class="grid-4">
+        <div class="card small"><h4>Scanner</h4><p>Lorem ipsum dolor sit amet, consectetur.</p></div>
+        <div class="card small"><h4>Relatórios</h4><p>Lorem ipsum dolor sit amet, consectetur.</p></div>
+        <div class="card small"><h4>Dashboards</h4><p>Lorem ipsum dolor sit amet, consectetur.</p></div>
+        <div class="card small"><h4>Integrações</h4><p>Lorem ipsum dolor sit amet, consectetur.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTEGRAÇÃO (sem citar marcas) -->
+  <section class="section alt" data-aos="fade-up">
+    <div class="container two-col">
+      <div class="col media">
+        <img src="assets/integration-placeholder-1280x800.webp" alt="Integração do fluxo HUZE" />
+      </div>
+      <div class="col">
+        <h2>Integração fluida</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi ut dictum lacus. Integer efficitur tellus sit amet lorem feugiat, a gravida arcu porttitor.</p>
+        <ul class="list">
+          <li>Provisionamento de projetos e permissões</li>
+          <li>Sincronização de tarefas e cronograma</li>
+          <li>Relatórios e documentos centralizados</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section id="pricing" class="section" data-aos="fade-up">
+    <div class="container">
+      <h2>Pricing</h2>
+      <div class="grid-3">
+        <div class="card price">
+          <h3>Start</h3>
+          <p class="price-tag">R$ —</p>
+          <ul class="list">
+            <li>Lorem ipsum feature</li>
+            <li>Lorem ipsum feature</li>
+            <li>Lorem ipsum feature</li>
+          </ul>
+          <a class="btn btn-primary" href="/login">Assinar</a>
+        </div>
+        <div class="card price featured">
+          <h3>Pro</h3>
+          <p class="price-tag">R$ —</p>
+          <ul class="list">
+            <li>Lorem ipsum feature</li>
+            <li>Lorem ipsum feature</li>
+            <li>Lorem ipsum feature</li>
+          </ul>
+          <a class="btn btn-primary" href="/login">Assinar</a>
+        </div>
+        <div class="card price">
+          <h3>Enterprise</h3>
+          <p class="price-tag">Fale conosco</p>
+          <ul class="list">
+            <li>Lorem ipsum feature</li>
+            <li>Lorem ipsum feature</li>
+            <li>Lorem ipsum feature</li>
+          </ul>
+          <a class="btn btn-outline" href="#contato">Contato</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="contato" class="footer">
+    <div class="container footer-inner">
+      <div class="brand">
+        <div class="logo small"></div>
+        <span>HUZE</span>
+      </div>
+      <div class="cols">
+        <div>
+          <h5>Produto</h5>
+          <a href="#inicio">Início</a>
+          <a href="#pricing">Pricing</a>
+        </div>
+        <div>
+          <h5>Recursos</h5>
+          <a href="#">Docs</a>
+          <a href="#">Ajuda</a>
+        </div>
+        <div>
+          <h5>Empresa</h5>
+          <a href="#">Contato</a>
+          <a href="#">Termos</a>
+        </div>
+      </div>
+    </div>
+    <div class="copy">© 2025 HUZE — Todos os direitos reservados.</div>
   </footer>
+
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init({ duration: 700, easing: 'ease-out-quart', once: true });
+  </script>
 </body>
 </html>
